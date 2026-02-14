@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "S5raPh24f7M6M7M2AtwfGxh7NMwABGMuQarJjXNxxkY=",
+  "Source": "TaskManager(Api)",
+  "BasePath": "_content/TaskManager(Api)",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

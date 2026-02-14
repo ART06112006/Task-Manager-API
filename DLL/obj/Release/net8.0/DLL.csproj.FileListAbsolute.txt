@@ -1,0 +1,17 @@
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\bin\Release\net8.0\DLL.deps.json
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\bin\Release\net8.0\DLL.runtimeconfig.json
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\bin\Release\net8.0\DLL.dll
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\bin\Release\net8.0\DLL.pdb
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\bin\Release\net8.0\Domain.dll
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\bin\Release\net8.0\Domain.pdb
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.csproj.AssemblyReference.cache
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.AssemblyInfoInputs.cache
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.AssemblyInfo.cs
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.csproj.CoreCompileInputs.cache
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.csproj.Up2Date
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.dll
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\refint\DLL.dll
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.pdb
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\DLL.genruntimeconfig.cache
+C:\Users\Nout\source\repos\TaskManager(Api)\DLL\obj\Release\net8.0\ref\DLL.dll
